@@ -1,0 +1,17 @@
+{
+    "app_name": "TaskScheduler",   
+    "version": "1.0.0",   
+    "max_workers": 4,   
+    "queue": {
+        "max_size": 1000,   
+        "default_priority": 0   
+    },
+    "executor": {
+        "timeout": 300,   
+        "retry_count": 3   
+    },
+    "logging": {
+        "level": "INFO",   
+        "file": "scheduler.log"   
+    }
+}
